@@ -8,13 +8,10 @@ That seems a silly question, doesn’t it? I mean, because as I understand it, o
 
 This tool does not need any explanation to nerds above a certain age, and I actually assumed the general public would understand its necessity but as it turns out, the first person I told what I was up to was unaware and would have thought me completely insane did she not understand my love for creating ludicrous things, precisely because they are ludicrous, so she chalked it up to that. So.. Here I will attempt to explain some things, likely in an incoherent manner but the facts will be true, so that the non-nerdy masses and younguns might understand the why and wherefore.
 
-## blah history
+## History and such
 
 Zork and Doom: Parallel Legends in Gaming History
 Both Zork and Doom stand as towering landmarks in the evolution of computer gaming, each leaving an indelible mark on the industry. Beyond their individual achievements, these games share remarkable similarities in their hackability, design principles, and the vibrant communities that have continued to celebrate and expand upon their legacies.
-
-Foundations of Hackability
-From the very beginning, both Zork and Doom were designed in ways that invited players to delve deeper into their inner workings, fostering a culture of hacking and modification.
 
 The first version of Zork, known as MDL Zork, was developed by MIT hackers Tim Anderson, Marc Blank, Bruce Daniels, and Dave Lebling between 1977 and 1979. Written in MDL (MIT Design Language), a Lisp-like functional language created at MIT, MDL Zork ran on the PDP-10. Zork's transition from MDL to other programming languages (Fortran and later C) by Bob Supnik in 1980 enabled it to spread widely among DEC user groups as "mainframe Zork" or "Dungeon". This portability and the game's engaging nature led to widespread hacking and modification by users, laying the groundwork for interactive fiction as a genre.
 
