@@ -16,11 +16,9 @@ The first version of Zork, known as MDL Zork, was developed by MIT hackers Tim A
 
 __The author of Zilch has a terrific and detailed technical write up on ZIL and the Infocom compiler and Z-machine architecture here: https://github.com/ZoBoRf/ZILCH-How-to__
 
-Released in 1993 by id Software, Doom revolutionized the gaming world with its fast-paced, first-person shooter gameplay. The game's modular architecture, separating the core engine from the game data stored in WAD files, made it easy for players to modify levels, textures, and gameplay mechanics. Doom's source code was eventually released, cementing its status as a platform for endless experimentation and customization.
-
-Both games exhibited innovative design principles that encouraged players to explore and modify the games themselves.
-
 As Infocom transitioned Zork to home computers, they faced significant technical challenges. MDL programs couldn't run on early home computers like the Apple II or TRS-80. Thus, the Infocom team designed the Z-machine, a virtual machine for which they wrote a high-level language called ZIL (Zork Implementation Language). Games written in ZIL were compiled into Z-code, which could be interpreted by the Z-machine emulator, ZIP, on 16-bit home computers. This clever use of a virtual machine allowed Zork and other Infocom games to be highly portable and easily modifiable.
+
+Released in 1993 by id Software, Doom revolutionized the gaming world with its fast-paced, first-person shooter gameplay. The game's modular architecture, separating the core engine from the game data stored in WAD files, made it easy for players to modify levels, textures, and gameplay mechanics. Doom's source code was eventually released, cementing its status as a platform for endless experimentation and customization.
 
 Doom's design focused on visceral, fast-paced action and atmospheric environments. Its use of 3D graphics (albeit with 2D sprites) and dynamic lighting set new standards for immersion. The simplicity and flexibility of Doom's level design tools empowered a generation of players to create custom maps and mods, leading to a thriving ecosystem of user-generated content that extended the game's lifespan far beyond its initial release.
 
