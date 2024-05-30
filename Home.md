@@ -46,6 +46,6 @@ Modern interpreters and emulators make it possible to play Zork on contemporary 
 Doom is famously ported to every conceivable platform, from smartwatches to thermostats, showcasing the game's flexibility and the community's ingenuity. This "Doom on everything" ethos highlights both a technical challenge and a cultural phenomenon, celebrating the game's legacy in a playful, accessible way.
 
 ## Conclusion
-Zork and Doom, while vastly different in gameplay and era, share a profound legacy of hackability, innovative design, and community-driven evolution. As landmarks of gaming history, they continue to inspire and engage, proving that the spirit of exploration and creativity they embodied is as relevant today as it was at their inception.
+Zork and Doom, while vastly different in gameplay and era, share a profound legacy of hackability, innovative design, and community-driven evolution. As milestomes of gaming history, they continue to inspire and engage, proving that the spirit of exploration and creativity they embodied is as relevant today as it was at their inception.
 
-It is in this spirit of Gaming, Hacking, and Community that Wadzilla was created.  
+It is in this spirit of Exploration, Hacking, and Community that Wadzilla was created.  
