@@ -38,8 +38,6 @@ The interactive fiction community, inspired by Zork and its contemporaries, has 
 
 Doom's community is legendary for its dedication and productivity. From the early days of modding tools like DEU and DCK to modern editors like GZDoom Builder, the tools for creating custom content have evolved alongside the community's skills. The release of source ports and continuous development of mods, total conversions, and even entirely new games built on the Doom engine are testaments to the game's enduring appeal. Events like Doomworld's Cacowards celebrate the best of community-created content each year.
 
-Both Zork and Doom benefit from a wave of vintage tech nostalgia, as new generations of gamers and developers rediscover these classics and appreciate their historical significance.
-
 Modern interpreters and emulators make it possible to play Zork on contemporary devices. The game's influence is seen in modern interactive fiction and narrative-driven games, where the emphasis on storytelling and player choice remains paramount.
 
 Doom is famously ported to every conceivable platform, from smartwatches to thermostats, showcasing the game's flexibility and the community's ingenuity. This "Doom on everything" ethos highlights both a technical challenge and a cultural phenomenon, celebrating the game's legacy in a playful, accessible way.
