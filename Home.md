@@ -14,9 +14,9 @@ Both Zork and Doom stand as towering landmarks in the evolution of computer gami
 
 The first version of Zork, known as MDL Zork, was developed by MIT hackers Tim Anderson, Marc Blank, Bruce Daniels, and Dave Lebling between 1977 and 1979. Written in MDL (MIT Design Language), a Lisp-like functional language created at MIT, MDL Zork ran on the PDP-10. Zork's transition from MDL to other programming languages (Fortran and later C) by Bob Supnik in 1980 enabled it to spread widely among DEC user groups as "mainframe Zork" or "Dungeon". This portability and the game's engaging nature led to widespread hacking and modification by users, laying the groundwork for interactive fiction as a genre.
 
-__The author of Zilch has a terrific and detailed technical write up on ZIL and the Infocom compiler and Z-machine architecture here: https://github.com/ZoBoRf/ZILCH-How-to__
-
 As Infocom transitioned Zork to home computers, they faced significant technical challenges. MDL programs couldn't run on early home computers like the Apple II or TRS-80. Thus, the Infocom team designed the Z-machine, a virtual machine for which they wrote a high-level language called ZIL (Zork Implementation Language). Games written in ZIL were compiled into Z-code, which could be interpreted by the Z-machine emulator, ZIP, on 16-bit home computers. This clever use of a virtual machine allowed Zork and other Infocom games to be highly portable and easily modifiable.
+
+__The author of Zilch has a terrific and detailed technical write up on ZIL and the Infocom compiler and Z-machine architecture here: https://github.com/ZoBoRf/ZILCH-How-to__
 
 Released in 1993 by id Software, Doom revolutionized the gaming world with its fast-paced, first-person shooter gameplay. The game's modular architecture, separating the core engine from the game data stored in WAD files, made it easy for players to modify levels, textures, and gameplay mechanics. Doom's source code was eventually released, cementing its status as a platform for endless experimentation and customization.
 
