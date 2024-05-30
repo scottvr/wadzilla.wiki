@@ -6,7 +6,7 @@ That seems a silly question, doesn’t it? I mean, because as I understand it, o
 
 # But Really, Why?
 
-This tool does not need any explanation to nerds above a certain age, and I actually assumed the general public would understand its necessity but as it turns out, the first person I told what I was up to was unaware and would have thought me completely insane did she not understand my love for creating ludicrous things, precisely because they are ludicrous, so she chalked it up to that. So.. Here I will attempt to explain some things,so that the non-nerdy masses and younguns might understand the why and wherefore.
+This tool does not need any explanation to nerds above a certain age, and I actually assumed the general public would understand its necessity but as it turns out, the first person I told what I was up to was unaware and would have thought me completely insane did she not understand my love for creating ludicrous things precisely because they are ludicrous, and she chalked it up to that. So.. Here I will attempt to explain some things,so that the non-nerdy masses and younguns might understand the why and wherefore.
 
 # History and such
 
