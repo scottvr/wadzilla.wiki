@@ -1,18 +1,18 @@
 Welcome to the wadzilla wiki!
 
-## Why?
+# Why?
 
 That seems a silly question, doesn’t it? I mean, because as I understand it, our goal is to have Doom run on every machine. 
 
-## But Really, Why?
+# But Really, Why?
 
 This tool does not need any explanation to nerds above a certain age, and I actually assumed the general public would understand its necessity but as it turns out, the first person I told what I was up to was unaware and would have thought me completely insane did she not understand my love for creating ludicrous things, precisely because they are ludicrous, so she chalked it up to that. So.. Here I will attempt to explain some things, likely in an incoherent manner but the facts will be true, so that the non-nerdy masses and younguns might understand the why and wherefore.
 
-## History and such
+# History and such
 
 Both Zork and Doom stand as towering landmarks in the evolution of computer gaming, each leaving an indelible mark on the industry. Beyond their individual achievements, these games share remarkable similarities in their hackability, design principles, and the vibrant communities that have continued to celebrate and expand upon their legacies.
 
-# Architecture
+## Architecture
 The first version of Zork, known as MDL Zork, was developed by MIT hackers Tim Anderson, Marc Blank, Bruce Daniels, and Dave Lebling between 1977 and 1979. Written in MDL (MIT Design Language), a Lisp-like functional language created at MIT, MDL Zork ran on the PDP-10. Zork's transition from MDL to other programming languages (Fortran and later C) by Bob Supnik in 1980 enabled it to spread widely among DEC user groups as "mainframe Zork" or "Dungeon". This portability and the game's engaging nature led to widespread hacking and modification by users, laying the groundwork for interactive fiction as a genre.
 
 As Infocom transitioned Zork to home computers, they faced significant technical challenges. MDL programs couldn't run on early home computers like the Apple II or TRS-80. Thus, the Infocom team designed the Z-machine, a virtual machine for which they wrote a high-level language called ZIL (Zork Implementation Language). Games written in ZIL were compiled into Z-code, which could be interpreted by the Z-machine emulator, ZIP, on 16-bit home computers. This clever use of a virtual machine allowed Zork and other Infocom games to be highly portable and easily modifiable.
@@ -33,19 +33,19 @@ Doom's design focused on visceral, fast-paced action and atmospheric environment
 
 __Some Doom level editors are listed here: https://zdoom.org/wiki/Editing_tools#Level_editors__
 
-# Community
+## Community
 The communities that developed around Zork and Doom have played a crucial role in keeping these games relevant and beloved even decades after their release.
 
 The interactive fiction community, inspired by Zork and its contemporaries, has remained active and vibrant. Enthusiasts and hobbyists continue to create new text adventures, often using tools like Inform and TADS. Annual competitions like the Interactive Fiction Competition (IFComp) showcase the ongoing creativity and innovation within this niche yet passionate community.
 
 Doom's community is legendary for its dedication and productivity. From the early days of modding tools like DEU and DCK to modern editors like GZDoom Builder, the tools for creating custom content have evolved alongside the community's skills. The release of source ports and continuous development of mods, total conversions, and even entirely new games built on the Doom engine are testaments to the game's enduring appeal. Events like Doomworld's Cacowards celebrate the best of community-created content each year.
 
-# Hacking
+## Hacking
 Modern interpreters and emulators make it possible to play Zork on contemporary devices. The game's influence is seen in modern interactive fiction and narrative-driven games, where the emphasis on storytelling and player choice remains paramount.
 
 Doom is famously ported to every conceivable platform, from smartwatches to thermostats, showcasing the game's flexibility and the community's ingenuity. This "Doom on everything" ethos highlights both a technical challenge and a cultural phenomenon, celebrating the game's legacy in a playful, accessible way.
 
+## Conclusiom
 Zork and Doom, while vastly different in gameplay and era, share a profound legacy of hackability, innovative design, and community-driven evolution. As landmarks of gaming history, they continue to inspire and engage, proving that the spirit of exploration and creativity they embodied is as relevant today as it was at their inception.
 
-# Conclusiom
 It is in this spirit of Gaming, Hacking, and Community that Wadzilla was created.  
