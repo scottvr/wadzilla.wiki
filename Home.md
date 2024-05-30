@@ -20,14 +20,14 @@ __The author of Zilch has a terrific and detailed technical write up on ZIL and 
 
 Released in 1993 by id Software, Doom revolutionized the gaming world with its fast-paced, first-person shooter gameplay. The game's modular architecture, separating the core engine from the game data stored in WAD files, made it easy for players to modify levels, textures, and gameplay mechanics. Doom's source code was eventually released, cementing its status as a platform for endless experimentation and customization.
 
-__These documents provide some technical details from back in the day. 
+__These documents provide some technical details from back in the day.__
 
 https://doomwiki.org/wiki/WAD#:~:text=WAD%20(which%2C%20according%20to%20the,resources%20stored%20within%20the%20file.
 
 https://doomwiki.org/wiki/DeHackEd
 
-Additionally, id eventually released the full source code to the Doom engine: https://github.com/id-Software/DOOM
-__
+__Additionally, id eventually released the full source code to the Doom engine: https://github.com/id-Software/DOOM__
+
 Doom's design focused on visceral, fast-paced action and atmospheric environments. Its use of 3D graphics (albeit with 2D sprites) and dynamic lighting set new standards for immersion. The simplicity and flexibility of Doom's level design tools empowered a generation of players to create custom maps and mods, leading to a thriving ecosystem of user-generated content that extended the game's lifespan far beyond its initial release.
 
 The communities that developed around Zork and Doom have played a crucial role in keeping these games relevant and beloved even decades after their release.
