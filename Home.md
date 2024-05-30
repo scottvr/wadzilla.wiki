@@ -24,7 +24,9 @@ __These documents provide some technical details from back in the day.
 
 https://doomwiki.org/wiki/WAD#:~:text=WAD%20(which%2C%20according%20to%20the,resources%20stored%20within%20the%20file.
 
+https://doomwiki.org/wiki/DeHackEd
 
+Additionally, id eventually released the full source code to the Doom engine: https://github.com/id-Software/DOOM
 
 Doom's design focused on visceral, fast-paced action and atmospheric environments. Its use of 3D graphics (albeit with 2D sprites) and dynamic lighting set new standards for immersion. The simplicity and flexibility of Doom's level design tools empowered a generation of players to create custom maps and mods, leading to a thriving ecosystem of user-generated content that extended the game's lifespan far beyond its initial release.
 
