@@ -30,6 +30,8 @@ __Additionally, id eventually released the full source code to the Doom engine: 
 
 Doom's design focused on visceral, fast-paced action and atmospheric environments. Its use of 3D graphics (albeit with 2D sprites) and dynamic lighting set new standards for immersion. The simplicity and flexibility of Doom's level design tools empowered a generation of players to create custom maps and mods, leading to a thriving ecosystem of user-generated content that extended the game's lifespan far beyond its initial release.
 
+__Some Doom level editors are listed here: https://zdoom.org/wiki/Editing_tools#Level_editors__
+
 The communities that developed around Zork and Doom have played a crucial role in keeping these games relevant and beloved even decades after their release.
 
 The interactive fiction community, inspired by Zork and its contemporaries, has remained active and vibrant. Enthusiasts and hobbyists continue to create new text adventures, often using tools like Inform and TADS. Annual competitions like the Interactive Fiction Competition (IFComp) showcase the ongoing creativity and innovation within this niche yet passionate community.
