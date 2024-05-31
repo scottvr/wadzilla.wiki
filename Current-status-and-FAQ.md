@@ -14,7 +14,7 @@ It’s kind of in “funny Easter egg you can embed inside of a playable Zork or
 
 ## Ahh, still cool. There should be a portal that takes you to hell and that begins the doom play thru 
 
-That’s exactly the functionality it has now.  You can give my tool the existing Zork files and tell it to throw a Doom teleporter disk on the floor, where you would then enter the Martian hell of doom’s E1M1 map’s first room. 
+That’s exactly the functionality it has now.  You can generate a stand-alone ZIL file, or give my tool an  existing ZIL file and tell it to throw a Doom teleporter disk on the floor, where you would then enter the Martian hell of doom’s E1M1 map’s first room. 
 
 If you look at this piece of code, here’s what it adds to a room in Zork. (“A mysterious atmosphere fills the room.               A glowing green disc appears on the floor.") The rest of Zork stays the same. Then you would “stand green disk” or “use teleporter” and the game would say something like “you are standing in a room with green walls and a blue floor” (or whatever that first room looks like) “around you are shotgun shells and a medpak” (or whatever) and then you would be exploring the Doom world inside of the Zork game. 
 
