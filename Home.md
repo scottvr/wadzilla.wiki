@@ -8,7 +8,11 @@ That seems a silly question, doesn’t it? I mean, because as I understand it, o
 
 # But Really, Why?
 
-This tool does not need any explanation to certain nerds above a certain age, but I realize now that it was a myopic viewpoint from which I incorrectly assumed that the necessity, utility, and purpose of Wadzilla was obvious. The first person I told what I was up to  would have thought me completely insane did she not understand my love for creating ludicrous things precisely because they are ludicrous, but as such she chalked it up to that.  This caused me to understand that not everyone will know why the goal this project sets out to achieve so obviously needs to be achieved. So.. Here I will attempt to explain some things,so that the non-nerdy masses and younguns might understand the why and wherefore.
+This tool does not need any explanation to certain nerds above a certain age, but I realize now that it was a myopic viewpoint from which I incorrectly assumed that the necessity, utility, and purpose of Wadzilla was obvious. 
+
+The first person I told what I was up to  would have thought me completely insane did she not understand my love for creating ludicrous things precisely because they are ludicrous, but as such she chalked it up to that.  
+
+This caused me to understand that not everyone will know why the goal this project sets out to achieve so obviously needs to be achieved. So.. Here I will attempt to explain some things,so that the non-nerdy masses and younguns might understand the why and wherefore.
 
 # History and such
 
