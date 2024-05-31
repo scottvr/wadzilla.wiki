@@ -16,7 +16,7 @@ This caused me to understand that not everyone will know why the goal this proje
 
 # History and such
 
-Both Zork and Doom stand as towering landmarks in the evolution of computer gaming, each leaving an indelible mark on the industry. Beyond their individual achievements, these games share similarities in their hackability, design principles, and the vibrant communities that have continued to celebrate and expand upon their legacies.
+Both Zork and Doom stand as towering landmarks in the evolution of computer gaming, each leaving an indelible mark on the industry. Beyond their individual achievements, these games share similarities in their hackability, design principles, and the  communities that have continued to celebrate and expand upon their legacies.
 
 ## Architecture
 The first version of Zork, known as MDL Zork, was developed by MIT hackers Tim Anderson, Marc Blank, Bruce Daniels, and Dave Lebling between 1977 and 1979. Written in MDL (MIT Design Language), a Lisp-like functional language created at MIT, MDL Zork ran on the PDP-10. Zork's transition from MDL to other programming languages (Fortran and later C) by Bob Supnik in 1980 enabled it to spread widely among DEC user groups as "mainframe Zork" or "Dungeon". This portability and the game's engaging nature led to widespread hacking and modification by users, laying the groundwork for interactive fiction as a genre.
