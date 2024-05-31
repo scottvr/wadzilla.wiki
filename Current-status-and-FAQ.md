@@ -38,7 +38,7 @@ Right now, because it works without changing anything in the Doom world and beca
 
 I suppose once I make the conversion include attacks from the monsters and such, you could just allow yourself to die in any fashion, but as it is now you would sorta just be exploring the doom level “looking” at stuff. 
 
-## Cyanide tablet might be a good way to get there too. Or perhaps as a punishment for trying to save and exit; you are branded a quitter and sent to Martian Hell
+## Cyanide tablet might be a good way to get there too. Or perhaps as a punishment for trying to save and exit, you are branded a quitter and sent to Martian Hell
 
 Well, I am adding the ability to specify which room in the Zork map to add the portal to doom, so I could also make it easy for the user of my tool to specify the entrance and exit requirements, with the current “teleporter disk appears” text just as the default. 
 
