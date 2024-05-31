@@ -31,7 +31,7 @@ Released in 1993 by id Software, Doom revolutionized the gaming world with its f
 
 __These documents provide some technical details from back in the day:__
 
-https://doomwiki.org/wiki/WAD#:~:text=WAD%20(which%2C%20according%20to%20the,resources%20stored%20within%20the%20file.
+https://doomwiki.org/wiki/WAD#.
 
 https://doomwiki.org/wiki/DeHackEd
 
