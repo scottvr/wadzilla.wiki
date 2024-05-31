@@ -15,7 +15,7 @@ It’s kind of in “funny Easter egg you can embed inside of a playable Zork or
 
 That’s exactly the functionality it has now.  You can give my tool the existing Zork files and tell it to throw a Doom teleporter disk on the floor, where you would then enter the Martian hell of doom’s E1M1 map’s first room. 
 
-If you look at this piece of code, here’s what it adds to a room in Zork. The rest of Zork stays the same. Then you would “stand green disk” or “use teleporter” and the game would say something like “you are standing in a room with green walls and a blue floor” (or whatever that first room looks like) around you are shotgun shells and a medpak” (or whatever) and then you would be playing the text game, but Zork in the Doom world. 
+If you look at this piece of code, here’s what it adds to a room in Zork. (“A mysterious atmosphere fills the room.               A glowing green disc appears on the floor.") The rest of Zork stays the same. Then you would “stand green disk” or “use teleporter” and the game would say something like “you are standing in a room with green walls and a blue floor” (or whatever that first room looks like) “around you are shotgun shells and a medpak” (or whatever) and then you would be exploring the Doom world inside of the Zork game. 
 
 ``` Python
 def adjust_coordinates(self, existing_zil_map):
