@@ -27,7 +27,7 @@ __The author of Zilch has a terrific and detailed technical write up on ZIL and 
 
 Released in 1993 by id Software, Doom revolutionized the gaming world with its fast-paced, first-person shooter gameplay. The game's modular architecture, separating the core engine from the game data stored in WAD files, made it easy for players to modify levels, textures, and gameplay mechanics. Doom's source code was eventually released, cementing its status as a platform for endless experimentation and customization.
 
-__These documents provide some technical details from back in the day.__
+__These documents provide some technical details from back in the day:__
 
 https://doomwiki.org/wiki/WAD#:~:text=WAD%20(which%2C%20according%20to%20the,resources%20stored%20within%20the%20file.
 
