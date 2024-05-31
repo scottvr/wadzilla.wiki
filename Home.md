@@ -1,4 +1,5 @@
 Welcome to the wadzilla wiki!
+
 [Important update: current status and FAQ](https://github.com/scottvr/wadzilla/wiki/Current-status-and-FAQ)
 
 # Why?
