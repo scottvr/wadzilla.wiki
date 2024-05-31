@@ -67,4 +67,4 @@ I certainly found the very notion hilarious, prompting me to stay up all night m
 
 ### the name is perfection
 
-<heart emoji> Thank you!
+[heart emoji] Thank you!
