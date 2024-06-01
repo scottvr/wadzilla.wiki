@@ -1,6 +1,10 @@
 Ok so the “F” in FAQ is at this point an exaggeration, since only four people aside from myself even know of Wadzilla’s existence, but these are actual questions asked via SMS and they caused me to realize that the answers will be important to anyone who may find this project and, like 3/4 of the people who presently know of Wadzilla, are excited by the prospect and immediately want to play. 
 
 # Current Status
+***thanks to a helpful HN user I learned that "outputs ZIL" has been a lie for a while now, possibly the entire time it has been on GitHub. D'oh! That's embarassing. But anyway, quoting from my comment in the HN thread:
+> @quuxplusone and all I fixed my dunderheaded debug output commit that meant the "outputs ZIL" was a lie. This temporarily puts us back to a state where the Things have no locations in the ZIL, but I am working on that. I just wanted to show that it is back on track. Thanks Q+1!
+[https://github.com/scottvr/wadzilla/commit/b92f90070726088ba...](https://github.com/scottvr/wadzilla/commit/b92f90070726088ba3f8c0998b68005afff0bae5)
+
 Wadzilla is currently a PoC. Although in theory it “works”, it does not create an entertaining experience *as a game*, although to me it is quite fun just too see it output ZIL for all of the rooms in a DOOM WAD, with all of the objects in all of their correct locations by their plain English names, along with the 8-character names for the textures of the walls, floors, and ceilings in their relative positions in the room. Part of that enjoyment of course comes from knowing what it entails just to get that far, so the amount of entertainment you derive from that may be far less.  In fact, I suspect that for most people at this point the most amusing thing about Wadzilla will be the very concept of its existence - and of course the name,  which I will take credit for while also acknowledging how fortuitous it is that the project practically named itself. “What should I name a tool that converts WAD to ZIL? Oh yeah, right. Of course. Wadzilla.”
 
 # FAQ (actual questions and answers taken from text message conversations)
