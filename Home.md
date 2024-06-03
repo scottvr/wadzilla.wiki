@@ -1,4 +1,4 @@
-It Runs Doom." "Zork?" "Yes." Wadzilla converts Doom WAD files into ZIL text format suitable for compilation to an Infocom-style game, because Doom on Everything.
+“It Runs Doom." "Zork?" "Yes."
 
 # What?
 Wadzilla is a tool used to convert DOOM WAD files to ZIL text output to facilitate playing DOOM on an Infocom Z-Machine. That is, to play DOOM in Zork. 
